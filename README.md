@@ -1,0 +1,2 @@
+- Learnt about dependency injection using annotation
+- Resolved mutiple bean condition using @Primary annotation 
